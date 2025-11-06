@@ -1,0 +1,4 @@
+1. Descripción del proyecto
+
+Este proyecto busca mejorar la interacción con clientes otorgando la información necesaria al género de un nombre. Básicamente determina si el nombre es utilizado como femenino o como masculino.
+
