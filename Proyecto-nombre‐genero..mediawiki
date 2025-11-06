@@ -6,3 +6,16 @@ Este proyecto busca desarrollar una aplicación en Android, con el objetivo de m
 
 Suele suceder que los nombres de las personas, en diferentes países y culturas son utilizados como nombres masculinos o femeninos. Las empresas muchas veces tienen dificultades para determinar el tratamiento que se le va a dar a un cliente, tratando de determinar si debe ponerse Sr.  o Sra. al frente de los nombres. Esta situación muchas veces genera una incomodidad al cliente que debe aclarar su género e incluso puede sentirse ofendido, pudiendo llegar a perder su interes por relacionarse con la empresa.
 
+3. Plataforma
+
+Desarrollo en Android Studio.
+Requiere de conexión a internet. 
+Utilizará Google Cloud iniciar sesión y dar la seguridad correspondiente.
+
+4. Interfaz de usuario 
+
+Inicia acreditando el usuario a traves de Google.
+Solicita el nombre a evaluar.
+Muestra el género del nombre informado.
+Cierra sesión.
+
