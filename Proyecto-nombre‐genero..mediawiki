@@ -1,4 +1,8 @@
 1. Descripción del proyecto
 
-Este proyecto busca mejorar la interacción con clientes otorgando la información necesaria al género de un nombre. Básicamente determina si el nombre es utilizado como femenino o como masculino.
+Este proyecto busca desarrollar una aplicación en Android, con el objetivo de mejorar la interacción con clientes otorgando la información necesaria al género de un nombre. Básicamente determina si el nombre es utilizado como femenino o como masculino.
+
+2. Exposición del problema
+
+Suele suceder que los nombres de las personas, en diferentes países y culturas son utilizados como nombres masculinos o femeninos. Las empresas muchas veces tienen dificultades para determinar el tratamiento que se le va a dar a un cliente, tratando de determinar si debe ponerse Sr.  o Sra. al frente de los nombres. Esta situación muchas veces genera una incomodidad al cliente que debe aclarar su género e incluso puede sentirse ofendido, pudiendo llegar a perder su interes por relacionarse con la empresa.
 
