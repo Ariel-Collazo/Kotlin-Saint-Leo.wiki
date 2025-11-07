@@ -24,9 +24,10 @@ También permite ver el porcentaje de uso en ese género del nombre solicitado.
 
 6. Diseno Wareframes o esquemas de página
 
-La aplicación despliega una pantalla con el campo necesario para poder ingresar el nombre que se analizará.
+La aplicación despliega una pantalla con un mensaje de bienvenida y un botón de avance.
+Luego aparece una pantalla con el campo necesario para poder ingresar el nombre que se analizará.
 A continuación el usuario puede hacer la solicitud a través del botón correspondiente.
-En la pantalla actualizada aparecerá el género del nombre y el porcentaje de utilización en ese género.
+En la pantalla actualizada aparecerá el género del nombre y el porcentaje de utilización en ese género y dejará abierta la posibilidad de volver a consultar con otro nombre.
 
 
 
