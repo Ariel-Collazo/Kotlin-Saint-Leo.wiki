@@ -10,12 +10,23 @@ Suele suceder que los nombres de las personas, en diferentes países y culturas 
 
 Desarrollo en Android Studio.
 Requiere de conexión a internet. 
-Utilizará Google Cloud iniciar sesión y dar la seguridad correspondiente.
 
 4. Interfaz de usuario 
 
-Inicia acreditando el usuario a traves de Google.
-Solicita el nombre a evaluar.
+Inicia con una pantalla de bienvenida y la posibilidad de ingresar el nombre a buscar.
 Muestra el género del nombre informado.
-Cierra sesión.
+
+5. Funcionalidad de la app
+
+La aplicación permite ingresar un nombre de pila para ser evaluado.
+Luego de ser evaluado permite ver el género.
+También permite ver el porcentaje de uso en ese género del nombre solicitado.
+
+6. Diseno Wareframes o esquemas de página
+
+La aplicación despliega una pantalla con el campo necesario para poder ingresar el nombre que se analizará.
+A continuación el usuario puede hacer la solicitud a través del botón correspondiente.
+En la pantalla actualizada aparecerá el género del nombre y el porcentaje de utilización en ese género.
+
+
 
